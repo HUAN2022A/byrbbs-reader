@@ -1,0 +1,286 @@
+/* These additions are visible only with the entry theme enabled. */
+.br-entry-heading,
+.br-entry-field-label {
+  display: none;
+}
+
+html[data-byr-reader-page="entry"] body {
+  min-width: 0 !important;
+  min-height: 100vh;
+  background: var(--br-bg) !important;
+  color: var(--br-text);
+}
+
+html[data-byr-reader-page="entry"] #wrap {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(20rem, 1fr);
+  width: min(66rem, calc(100% - 2rem));
+  margin: clamp(1rem, 8vh, 6rem) auto 0;
+  overflow: hidden;
+  text-align: start !important;
+  background: var(--br-surface);
+  border: 1px solid var(--br-line);
+  border-radius: var(--br-radius);
+}
+
+html[data-byr-reader-page="entry"] #preImg {
+  width: auto !important;
+  height: auto !important;
+  margin: 0 !important;
+  min-width: 0;
+  align-self: stretch;
+  background: var(--br-accent-soft);
+}
+
+html[data-byr-reader-page="entry"] #preImg a {
+  display: block;
+  height: 100%;
+}
+
+html[data-byr-reader-page="entry"] #preImg a:focus-visible {
+  outline-offset: -4px;
+}
+
+html[data-byr-reader-page="entry"] #preImg img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-height: 38rem;
+  object-fit: cover;
+  object-position: center;
+  border: 0 !important;
+}
+
+html[data-byr-reader-page="entry"] #login {
+  min-width: 0;
+  margin: 0 !important;
+  padding: clamp(1.25rem, 4vw, 3rem);
+}
+
+html[data-byr-reader-page="entry"] .br-entry-heading {
+  display: block;
+  margin: 0 0 1.25rem;
+  color: var(--br-text);
+  font-size: clamp(1.6rem, 4vw, 2.25rem);
+  line-height: 1.3;
+  font-weight: 700;
+}
+
+html[data-byr-reader-page="entry"] #f_login {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+  margin: 0;
+}
+
+html[data-byr-reader-page="entry"] #f_login .br-entry-field-label {
+  display: block;
+  flex-basis: 100%;
+  margin: 0.25rem 0 -0.25rem;
+  color: var(--br-muted);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+html[data-byr-reader-page="entry"] #f_login :is(input, select) {
+  box-sizing: border-box;
+  min-height: 2.65rem;
+  margin: 0 !important;
+  padding: 0.55rem 0.75rem !important;
+  color: var(--br-text) !important;
+  font: inherit !important;
+  font-size: 0.9rem !important;
+  line-height: 1.4 !important;
+  background: var(--br-surface) !important;
+  border: 1px solid var(--br-line) !important;
+  border-radius: 0.375rem;
+}
+
+html[data-byr-reader-page="entry"] #f_login :is(.input-text, select) {
+  width: 100% !important;
+  height: auto !important;
+  margin-bottom: 0.25rem !important;
+}
+
+html[data-byr-reader-page="entry"] #f_login :is(.input-text, select, .submit):focus-visible {
+  outline: 2px solid var(--br-accent);
+  outline-offset: 2px;
+}
+
+html[data-byr-reader-page="entry"] #f_login .submit {
+  flex: 1 1 auto;
+  height: auto !important;
+  cursor: pointer;
+}
+
+html[data-byr-reader-page="entry"] #f_login #b_login {
+  flex-basis: 100%;
+  margin-top: 0.5rem !important;
+  color: var(--br-surface) !important;
+  background: var(--br-accent) !important;
+  border-color: var(--br-accent) !important;
+  font-weight: 700 !important;
+}
+
+html[data-byr-reader-page="entry"] #f_login .submit:not(#b_login):hover {
+  color: var(--br-accent) !important;
+  background: var(--br-hover) !important;
+}
+
+html[data-byr-reader-page="entry"] #b_adv {
+  grid-column: 1 / -1;
+}
+
+html[data-byr-reader-page="entry"] #b_adv:has(ul:empty) {
+  display: none;
+}
+
+html[data-byr-reader-page="entry"] #bot_foot {
+  width: min(66rem, calc(100% - 2rem)) !important;
+  color: var(--br-muted);
+}
+
+html[data-byr-reader-page="entry"] #bot_info {
+  color: var(--br-muted);
+  overflow-wrap: anywhere;
+}
+
+html[data-byr-reader-page="entry"] #bot_info span {
+  color: var(--br-text);
+}
+
+@media (max-width: 720px) {
+  html[data-byr-reader-page="entry"] #wrap {
+    grid-template-columns: minmax(0, 1fr);
+    margin-top: 1rem;
+  }
+
+  html[data-byr-reader-page="entry"] #preImg img {
+    height: clamp(8rem, 30vw, 13rem);
+  }
+
+  html[data-byr-reader-page="entry"] #f_login .submit {
+    min-height: 44px;
+  }
+}
+
+/* Preserve the site's column and widget order so drag, collapse, and keyboard navigation agree. */
+html[data-byr-reader-page="home"] #body #columns {
+  display: flex;
+  align-items: flex-start;
+  gap: clamp(0.75rem, 2vw, 1.4rem);
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+html[data-byr-reader-page="home"] #body #columns > .column {
+  flex: 1 1 0;
+  float: none !important;
+  min-width: 0;
+  width: auto !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+html[data-byr-reader-page="home"] #body #columns > .column:has(> .widget:is([id="topten"], [id^="topten-"])) {
+  flex-grow: 1.6;
+}
+
+html[data-byr-reader-page="home"] #body .widget {
+  margin: 0 0 1.25rem !important;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--br-text);
+}
+
+html[data-byr-reader-page="home"] #body .widget-head {
+  box-sizing: border-box;
+  display: flow-root;
+  height: auto !important;
+  min-height: 2.5rem;
+  padding: 0.55rem 0.75rem !important;
+  color: var(--br-text) !important;
+  background: var(--br-accent-soft) !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--br-line) !important;
+  border-radius: var(--br-radius) var(--br-radius) 0 0;
+}
+
+html[data-byr-reader-page="home"] #body .widget-title {
+  color: var(--br-text) !important;
+  font-size: 0.95rem !important;
+  line-height: 1.45 !important;
+  font-weight: 700;
+}
+
+html[data-byr-reader-page="home"] #body .widget:is([id="topten"], [id^="topten-"]) .widget-head {
+  border-inline-start: 3px solid var(--br-accent) !important;
+}
+
+html[data-byr-reader-page="home"] #body .widget-content {
+  height: auto;
+  padding: 0 0.75rem 0.35rem !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--br-line) !important;
+  background: var(--br-surface) !important;
+  color: var(--br-text) !important;
+}
+
+html[data-byr-reader-page="home"] #body .widget-content :is(.w-list-line, .w-list-float) {
+  box-sizing: border-box;
+  width: auto !important;
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+html[data-byr-reader-page="home"] #body .widget-content :is(.w-list-line, .w-list-float) > li {
+  box-sizing: border-box;
+  min-height: 2.25rem;
+  height: auto !important;
+  padding: 0.4rem 0.15rem !important;
+  color: var(--br-muted);
+  line-height: 1.45;
+  white-space: normal;
+}
+
+html[data-byr-reader-page="home"] #body .widget-content .w-list-line > li + li {
+  border-top: 1px solid var(--br-line);
+}
+
+html[data-byr-reader-page="home"] #body .widget-content :is(.w-list-line, .w-list-float) > li:is(:hover, .kb) {
+  background: var(--br-hover) !important;
+}
+
+html[data-byr-reader-page="home"] #body .widget-content a {
+  color: var(--br-text) !important;
+  overflow-wrap: anywhere;
+}
+
+html[data-byr-reader-page="home"] #body .widget-content a:is(:hover, :focus-visible) {
+  color: var(--br-accent) !important;
+  text-decoration: underline;
+}
+
+html[data-byr-reader-page="home"] #body .widget-content img {
+  max-width: 100%;
+  height: auto;
+}
+
+html[data-byr-reader-page="home"] #body .widget.kb .widget-head {
+  outline: 2px solid var(--br-accent);
+  outline-offset: -2px;
+}
+
+@media (max-width: 980px) {
+  html[data-byr-reader-page="home"] #body #columns {
+    display: block;
+  }
+
+  html[data-byr-reader-page="home"] #body #columns > .column {
+    width: 100% !important;
+  }
+}

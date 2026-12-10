@@ -1,0 +1,345 @@
+/* One reading surface for the thread, with a quiet author gutter and clear floor dividers. */
+html[data-byr-reader-page="article"] #body {
+  --br-reading-pad: clamp(14px, 3vw, 34px);
+  max-width: 66rem;
+  margin-inline: auto;
+}
+
+html[data-byr-reader-page="article"] #body > .b-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px 16px;
+  height: auto;
+  margin-block: 16px 0;
+  padding: 24px var(--br-reading-pad) 20px;
+  border: 1px solid var(--br-line);
+  border-block-start: 3px solid var(--br-accent);
+  border-radius: var(--br-radius) var(--br-radius) 0 0;
+  background: var(--br-surface);
+  color: var(--br-text);
+  font-size: clamp(19px, 2.3vw, 26px);
+  line-height: 1.45;
+}
+
+html[data-byr-reader-page="article"] #body > .b-head .n-left {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+html[data-byr-reader-page="article"] #body > .b-head .n-right {
+  float: none;
+  font-size: 12px;
+  font-weight: 400;
+}
+
+html[data-byr-reader-page="article"] #body > .b-head .n-right a {
+  color: var(--br-muted) !important;
+}
+
+html[data-byr-reader-page="article"] #body > .b-content {
+  overflow: visible;
+  padding: 0;
+  border: 1px solid var(--br-line);
+  border-block-start: 0;
+  border-radius: 0 0 var(--br-radius) var(--br-radius);
+  background: var(--br-surface);
+  color: var(--br-text);
+}
+
+html[data-byr-reader-page="article"] .a-wrap {
+  margin: 0;
+  border: 0;
+  border-block-end: 1px solid var(--br-line);
+  border-radius: 0;
+}
+
+html[data-byr-reader-page="article"] .a-wrap.kb {
+  border: 0;
+  outline: 2px solid var(--br-accent);
+  outline-offset: -2px;
+}
+
+html[data-byr-reader-page="article"] table.article {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+}
+
+html[data-byr-reader-page="article"] table.article :is(.a-head, .a-bottom) {
+  height: auto;
+}
+
+html[data-byr-reader-page="article"] table.article > tbody > tr > td {
+  border-color: var(--br-line);
+  background: transparent;
+}
+
+html[data-byr-reader-page="article"] table.article :is(.a-head, .a-bottom) > td {
+  padding: 10px var(--br-reading-pad);
+  color: var(--br-muted);
+  line-height: 1.55;
+}
+
+html[data-byr-reader-page="article"] table.article .a-head {
+  background: var(--br-hover);
+}
+
+html[data-byr-reader-page="article"] table.article .a-head .a-left {
+  width: 9rem;
+  box-sizing: border-box;
+  padding-inline: 12px;
+}
+
+html[data-byr-reader-page="article"] table.article .a-body .a-left {
+  padding: 14px 10px 0;
+  box-sizing: border-box;
+  background: var(--br-hover);
+  color: var(--br-muted);
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+html[data-byr-reader-page="article"] table.article .a-left:empty {
+  padding: 0;
+}
+
+html[data-byr-reader-page="article"] .a-u-name {
+  float: none;
+  margin: 0;
+  color: var(--br-text);
+  overflow-wrap: anywhere;
+}
+
+html[data-byr-reader-page="article"] .a-u-sex {
+  float: none;
+  margin: 0 2px;
+  padding: 0;
+  vertical-align: middle;
+}
+
+html[data-byr-reader-page="article"] .a-u-img {
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 auto 10px;
+}
+
+html[data-byr-reader-page="article"] .a-u-img img {
+  width: auto;
+  height: auto;
+  max-width: min(100%, 72px);
+  box-sizing: border-box;
+  border-color: var(--br-line);
+  border-radius: 6px;
+  background: var(--br-surface);
+}
+
+html[data-byr-reader-page="article"] :is(.a-u-uid, .a-u-info) {
+  width: auto;
+  max-width: 100%;
+  margin-bottom: 10px;
+  color: var(--br-muted);
+}
+
+html[data-byr-reader-page="article"] .a-u-info { display: flow-root; }
+
+html[data-byr-reader-page="article"] .a-u-info :is(dt, dd) {
+  height: auto;
+  overflow: visible;
+  color: inherit;
+}
+
+html[data-byr-reader-page="article"] .a-pos {
+  padding: 2px 8px;
+  border-radius: 4px;
+  background: var(--br-accent-soft);
+  color: var(--br-accent);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+html[data-byr-reader-page="article"] :is(.a-func, .a-status, .a-func-info) li {
+  height: auto;
+  margin: 2px 10px 2px 0;
+  line-height: 1.55;
+}
+
+html[data-byr-reader-page="article"] :is(.a-func, .a-status, .a-func-info) li a {
+  color: var(--br-muted);
+}
+
+html[data-byr-reader-page="article"] .a-func-info li samp { margin-inline-end: 2px; }
+
+html[data-byr-reader-page="article"] table.article .a-content,
+html[data-byr-reader-page="article"] table.article .a-content2 {
+  padding: 22px var(--br-reading-pad) 24px;
+  color: var(--br-text);
+  font-size: clamp(15px, 1.5vw, 17px);
+  line-height: 1.86;
+  overflow-wrap: anywhere;
+}
+
+html[data-byr-reader-page="article"] .a-content-wrap {
+  max-width: 68ch;
+  font-size: inherit;
+  line-height: inherit;
+}
+
+html[data-byr-reader-page="article"] .a-content-wrap img:not([alt^="ema"]) {
+  max-width: 100%;
+  height: auto;
+  margin-right: 0;
+  box-shadow: none;
+}
+
+html[data-byr-reader-page="article"] .a-content-wrap :is(ol, ul) { padding-inline-start: 1.35em; }
+html[data-byr-reader-page="article"] .a-content-wrap :is(p, ul, ol) { margin-block: 0.75em; }
+
+html[data-byr-reader-page="article"] .a-content-wrap :is(blockquote, pre) {
+  margin: 1em 0;
+  padding: 10px 14px;
+  border-inline-start: 3px solid var(--br-line);
+  background: var(--br-hover);
+  color: var(--br-muted);
+}
+
+html[data-byr-reader-page="article"] .a-content-wrap pre {
+  overflow-x: auto;
+  font-size: 0.9em;
+  line-height: 1.55;
+}
+
+html[data-byr-reader-page="article"] .a-content a { color: var(--br-accent); }
+html[data-byr-reader-page="article"] .a-content a:hover { text-decoration: underline; }
+
+/* BYR emits black and blue ANSI text for otherwise ordinary prose and links. */
+html[data-byr-reader-page="article"][data-byr-reader-theme="dark"] .a-content-wrap :is(.f007, .f015) {
+  color: var(--br-text);
+}
+
+html[data-byr-reader-page="article"][data-byr-reader-theme="dark"] .a-content-wrap .f008 {
+  color: var(--br-muted);
+}
+
+html[data-byr-reader-page="article"][data-byr-reader-theme="dark"] .a-content-wrap .f012 {
+  color: var(--br-accent);
+}
+
+html[data-byr-reader-page="article"] #nice_view {
+  width: auto;
+  max-width: 100%;
+  margin: 0;
+  padding: 12px var(--br-reading-pad);
+  box-sizing: border-box;
+  border: 0;
+  border-block-start: 2px solid var(--br-line);
+  background: var(--br-hover);
+  color: var(--br-text);
+}
+
+html[data-byr-reader-page="article"] :is(.a-nice-comment-divline h3, .a-nice-comment-divline h5, .a-nice-comment) {
+  background: transparent;
+  color: var(--br-text);
+}
+
+html[data-byr-reader-page="article"] .a-nice-comment { width: auto; }
+
+html[data-byr-reader-page="article"] .a-nice-comment-content {
+  color: var(--br-text);
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+html[data-byr-reader-page="article"] #body > :is(.t-pre, .t-pre-bottom) {
+  min-height: 0;
+  height: auto;
+  padding: 8px 0;
+  color: var(--br-muted);
+}
+
+html[data-byr-reader-page="article"] #body > :is(.t-pre, .t-pre-bottom)::after { content: ""; display: table; clear: both; }
+
+html[data-byr-reader-page="article"] .a-comment form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 10px;
+}
+
+html[data-byr-reader-page="article"] .a-comment-txt {
+  width: auto;
+  flex: 1 1 24rem;
+  min-width: 0;
+}
+
+html[data-byr-reader-page="article"] .a-comment {
+  width: auto;
+  max-width: 100%;
+  margin: 16px 0 0;
+  padding: 16px var(--br-reading-pad);
+  box-sizing: border-box;
+  border: 1px solid var(--br-line);
+  border-radius: var(--br-radius);
+  background: var(--br-surface);
+}
+
+html[data-byr-reader-page="article"] .a-comment textarea {
+  width: 100%;
+  box-sizing: border-box;
+  max-width: 100%;
+  padding: 8px;
+  border: 1px solid var(--br-line);
+  background: var(--br-surface);
+  color: var(--br-text);
+  font: inherit;
+  line-height: 1.65;
+}
+
+html[data-byr-reader-page="article"] .a-comment textarea:focus-visible {
+  outline: 2px solid var(--br-accent);
+  outline-offset: 2px;
+}
+
+@media (max-width: 640px) {
+  /* The site itself hides the collapsed body cell. Keep its display style intact. */
+  html[data-byr-reader-page="article"] table.article,
+  html[data-byr-reader-page="article"] table.article > tbody {
+    display: block;
+  }
+
+  html[data-byr-reader-page="article"] table.article :is(.a-head, .a-body, .a-bottom) {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+
+  html[data-byr-reader-page="article"] table.article .a-head .a-left {
+    width: auto;
+    border-inline-end: 0;
+  }
+
+  html[data-byr-reader-page="article"] table.article .a-head > td:last-child {
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+
+  html[data-byr-reader-page="article"] table.article .a-body > :is(.a-content, .a-content2) {
+    min-width: 0;
+    flex: 0 0 100%;
+    box-sizing: border-box;
+  }
+
+  html[data-byr-reader-page="article"] table.article .a-body .a-left {
+    width: 100%;
+    border-inline-end: 0;
+    padding: 6px var(--br-reading-pad);
+  }
+
+  html[data-byr-reader-page="article"] table.article .a-body .a-left:empty { padding: 0; }
+  html[data-byr-reader-page="article"] .a-u-img { float: left; margin: 0 10px 0 0; }
+  html[data-byr-reader-page="article"] .a-u-img img { max-width: 36px; }
+  html[data-byr-reader-page="article"] .a-u-info { margin: 0; }
+  html[data-byr-reader-page="article"] .a-u-info dd { width: auto; margin-inline-end: 8px; }
+  html[data-byr-reader-page="article"] .a-u-info dt { width: auto; margin-inline-end: 3px; }
+}

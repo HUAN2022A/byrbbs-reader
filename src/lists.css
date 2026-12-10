@@ -1,0 +1,345 @@
+/* Section directories and board topic lists */
+html[data-byr-reader-page="section"] #body,
+html[data-byr-reader-page="board"] #body {
+  color: var(--br-text);
+  container: br-list / inline-size;
+}
+
+html:is([data-byr-reader-page="section"], [data-byr-reader-page="board"]) #body > .b-head {
+  align-items: baseline;
+  background: transparent !important;
+  border: 0;
+  color: var(--br-text) !important;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  height: auto !important;
+  justify-content: space-between;
+  margin: 0 !important;
+  min-width: 0;
+  padding: 8px 0 12px !important;
+}
+
+html[data-byr-reader-page="section"] #body > .b-head {
+  font-size: 20px;
+  font-weight: 650;
+}
+
+html[data-byr-reader-page="board"] #body > .b-head {
+  color: var(--br-muted) !important;
+  font-size: 12px;
+  font-weight: 400;
+}
+
+html:is([data-byr-reader-page="section"], [data-byr-reader-page="board"]) #body > .b-head .n-right {
+  color: var(--br-muted);
+  float: none;
+  font-size: 12px;
+}
+
+html:is([data-byr-reader-page="section"], [data-byr-reader-page="board"]) #body > .b-head a {
+  color: var(--br-accent) !important;
+}
+
+html:is([data-byr-reader-page="section"], [data-byr-reader-page="board"]) #body .b-content:has(> .board-list) {
+  background: var(--br-surface) !important;
+  border: 1px solid var(--br-line) !important;
+  border-radius: var(--br-radius) !important;
+  overflow: auto !important;
+  padding: 0 !important;
+}
+
+html:is([data-byr-reader-page="section"], [data-byr-reader-page="board"]) #body .board-list {
+  background: var(--br-surface);
+  border: 0;
+  border-collapse: collapse;
+  color: var(--br-text);
+  font: inherit;
+  table-layout: auto !important;
+  width: 100% !important;
+}
+
+html:is([data-byr-reader-page="section"], [data-byr-reader-page="board"]) #body .board-list tr {
+  background: transparent;
+  border: 0;
+}
+
+html:is([data-byr-reader-page="section"], [data-byr-reader-page="board"]) #body .board-list :is(td, th) {
+  background: transparent !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--br-line) !important;
+  height: auto !important;
+  line-height: 1.45;
+  padding: 9px 10px !important;
+  vertical-align: middle;
+}
+
+html:is([data-byr-reader-page="section"], [data-byr-reader-page="board"]) #body .board-list th {
+  background: var(--br-bg) !important;
+  color: var(--br-muted) !important;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+html:is([data-byr-reader-page="section"], [data-byr-reader-page="board"]) #body .board-list tbody > tr:last-child > td {
+  border-bottom: 0 !important;
+}
+
+html:is([data-byr-reader-page="section"], [data-byr-reader-page="board"]) #body .board-list tbody > tr:is(:hover, :focus-within, .kb) > td {
+  background: var(--br-hover) !important;
+}
+
+html:is([data-byr-reader-page="section"], [data-byr-reader-page="board"]) #body .board-list td a {
+  color: var(--br-accent);
+  text-decoration: none;
+}
+
+html:is([data-byr-reader-page="section"], [data-byr-reader-page="board"]) #body .board-list td a:is(:hover, :focus-visible) {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+html:is([data-byr-reader-page="section"], [data-byr-reader-page="board"]) #body .board-list td:is(.title_1, .title_9) {
+  text-align: start !important;
+  width: auto !important;
+}
+
+html:is([data-byr-reader-page="section"], [data-byr-reader-page="board"]) #body .board-list td:is(.title_1, .title_9) a {
+  overflow-wrap: anywhere;
+  white-space: normal !important;
+}
+
+html:is([data-byr-reader-page="section"], [data-byr-reader-page="board"]) #body .board-list :is(.title_4, .title_5, .title_6, .title_7, .title_11) {
+  font-variant-numeric: tabular-nums;
+  text-align: end !important;
+}
+
+html[data-byr-reader-page="section"] #body .board-list td:is(.title_1, .title_2) {
+  color: var(--br-muted);
+  font-size: 12px;
+}
+
+html[data-byr-reader-page="section"] #body .board-list .title_1 a {
+  color: var(--br-text) !important;
+  font-size: 14px;
+  font-weight: 650;
+}
+
+html[data-byr-reader-page="section"] #body .board-list td.title_3 {
+  color: var(--br-muted);
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+html[data-byr-reader-page="section"] #body .board-list td.title_3 a[href*="/article/"] {
+  color: var(--br-text);
+  font-size: 13px;
+}
+
+html[data-byr-reader-page="board"] #body .board-list tr.top td {
+  background: var(--br-accent-soft) !important;
+}
+
+html[data-byr-reader-page="board"] #body .board-list td.title_8 {
+  padding-inline: 8px !important;
+  text-align: center;
+  width: 27px !important;
+}
+
+html[data-byr-reader-page="board"] #body .board-list td.title_9 > a {
+  color: var(--br-text) !important;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+html[data-byr-reader-page="board"] #body .board-list td.title_9 > a:visited {
+  color: var(--br-muted) !important;
+}
+
+html[data-byr-reader-page="board"] #body .board-list :is(.title_10, .title_11, .title_12, .threads-tab) {
+  color: var(--br-muted);
+  font-size: 12px;
+}
+
+html[data-byr-reader-page="board"] #body .board-list td.title_10 {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+html[data-byr-reader-page="board"] #body .board-list .title_11 + .title_10 {
+  text-align: end !important;
+}
+
+html[data-byr-reader-page="board"] #body .board-list td.title_12 {
+  overflow-wrap: anywhere;
+}
+
+html[data-byr-reader-page="board"] #body .board-list .threads-tab a {
+  margin-inline: 2px;
+}
+
+html[data-byr-reader-page="board"] #body :is(.t-pre, .t-pre-bottom) {
+  align-items: center;
+  background: transparent !important;
+  border: 0 !important;
+  box-sizing: border-box;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  height: auto !important;
+  justify-content: space-between;
+  margin: 0 !important;
+  padding: 10px 0 !important;
+  width: 100% !important;
+}
+
+html[data-byr-reader-page="board"] #body :is(.t-btn, .t-mode, .page, .pagination, .page-main, #f_search) {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  float: none !important;
+  gap: 6px;
+  height: auto !important;
+  margin: 0 !important;
+  max-width: 100%;
+  min-width: 0;
+  padding: 0 !important;
+}
+
+html[data-byr-reader-page="board"] #body :is(.t-btn, .page-main) a,
+html[data-byr-reader-page="board"] #body .button {
+  background: var(--br-surface) !important;
+  border: 1px solid var(--br-line) !important;
+  border-radius: 6px;
+  box-sizing: border-box;
+  color: var(--br-text) !important;
+  display: inline-block;
+  font-size: 13px;
+  height: auto !important;
+  line-height: 1.4;
+  margin: 0 !important;
+  padding: 5px 8px !important;
+  text-decoration: none;
+}
+
+html[data-byr-reader-page="board"] #body :is(.t-btn a, .page-main a, .button):hover {
+  background: var(--br-hover) !important;
+  color: var(--br-accent) !important;
+}
+
+html[data-byr-reader-page="board"] #body .page-main .page-select a {
+  background: var(--br-accent-soft) !important;
+  border-color: var(--br-accent) !important;
+  color: var(--br-accent) !important;
+  font-weight: 650;
+}
+
+html[data-byr-reader-page="board"] #body :is(.page-jump, #f_search) input[type="text"] {
+  background: var(--br-surface);
+  border: 1px solid var(--br-line);
+  border-radius: 6px;
+  box-sizing: border-box;
+  color: var(--br-text);
+  height: auto;
+  margin: 0;
+  padding: 5px 8px;
+}
+
+html[data-byr-reader-page="board"] #body .page-jump input[type="text"] {
+  width: 3.5em;
+}
+
+html[data-byr-reader-page="board"] #body #f_search input[type="text"] {
+  max-width: 100%;
+}
+
+@container br-list (max-width: 680px) {
+  html:is([data-byr-reader-page="section"], [data-byr-reader-page="board"]) #body .br-list-flow {
+    display: block;
+    min-width: 0 !important;
+  }
+
+  /* Keep column headers available to assistive technology. */
+  html:is([data-byr-reader-page="section"], [data-byr-reader-page="board"]) #body .br-list-flow > thead {
+    clip-path: inset(50%);
+    height: 1px !important;
+    overflow: hidden;
+    position: absolute;
+    white-space: nowrap;
+    width: 1px !important;
+  }
+
+  html:is([data-byr-reader-page="section"], [data-byr-reader-page="board"]) #body .br-list-flow > tbody {
+    display: block;
+  }
+
+  html:is([data-byr-reader-page="section"], [data-byr-reader-page="board"]) #body .br-list-flow > tbody > tr {
+    align-items: baseline;
+    border-bottom: 1px solid var(--br-line);
+    box-sizing: border-box;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 12px;
+    max-width: 100%;
+    padding: 10px 12px;
+  }
+
+  html:is([data-byr-reader-page="section"], [data-byr-reader-page="board"]) #body .br-list-flow > tbody > tr:last-child {
+    border-bottom: 0;
+  }
+
+  html:is([data-byr-reader-page="section"], [data-byr-reader-page="board"]) #body .br-list-flow > tbody > tr:is(:hover, :focus-within, .kb) {
+    background: var(--br-hover);
+  }
+
+  html:is([data-byr-reader-page="section"], [data-byr-reader-page="board"]) #body .br-list-flow > tbody > tr > td {
+    background: transparent !important;
+    border: 0 !important;
+    display: block;
+    max-width: 100%;
+    min-width: 0 !important;
+    overflow-wrap: anywhere;
+    padding: 0 !important;
+    text-align: start !important;
+    width: auto !important;
+  }
+
+  html[data-byr-reader-page="board"] #body .br-list-flow > tbody > tr.top {
+    background: var(--br-accent-soft);
+  }
+
+  html[data-byr-reader-page="board"] #body .br-list-flow td.title_8 {
+    flex: 0 0 18px;
+  }
+
+  html[data-byr-reader-page="board"] #body .br-list-flow td.title_9 {
+    flex: 1 0 calc(100% - 30px);
+  }
+
+  html[data-byr-reader-page="board"] #body .br-list-flow td.title_10 {
+    text-align: start !important;
+    white-space: normal !important;
+  }
+
+  html[data-byr-reader-page="board"] #body .br-list-flow td.title_11::before {
+    content: "回复 ";
+  }
+
+  html[data-byr-reader-page="board"] #body .br-list-flow td.title_11 + .title_10::before {
+    content: "更新 ";
+  }
+
+  html[data-byr-reader-page="section"] #body .br-list-flow td:is(.title_1, .title_3) {
+    flex-basis: 100%;
+  }
+
+  html[data-byr-reader-page="section"] #body .br-list-flow td:is(.title_4, .title_5, .title_6, .title_7) {
+    color: var(--br-muted);
+    font-size: 12px;
+  }
+
+  html[data-byr-reader-page="section"] #body .br-list-flow td.title_4::before { content: "在线 "; }
+  html[data-byr-reader-page="section"] #body .br-list-flow td.title_5::before { content: "今日 "; }
+  html[data-byr-reader-page="section"] #body .br-list-flow td.title_6::before { content: "主题 "; }
+  html[data-byr-reader-page="section"] #body .br-list-flow td.title_7::before { content: "文章 "; }
+}
