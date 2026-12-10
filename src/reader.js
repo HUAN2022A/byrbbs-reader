@@ -118,6 +118,8 @@ function mountControls() {
     menuButton.setAttribute('aria-expanded', 'false');
     returnLink = document.createElement('a');
     returnLink.textContent = '← 返回列表';
+    // Let the browser handle this hash link before the forum's delegated link handler.
+    returnLink.addEventListener('click', (event) => event.stopPropagation());
     controls.append(returnLink, menuButton, themeButton, toggleButton);
     syncTheme();
   }
@@ -182,7 +184,7 @@ function refresh() {
     themeButton.hidden = !page;
     menuButton.hidden = !page || page === 'entry' || !document.getElementById('menu');
     returnLink.hidden = !(page === 'article' && returnPoint && returnPoint.article === articleId(path));
-    if (!returnLink.hidden) returnLink.setAttribute('href', '/#!' + returnPoint.list.slice(1));
+    if (!returnLink.hidden) returnLink.setAttribute('href', '#!' + returnPoint.list.slice(1));
   } else if (controls) {
     controls.hidden = true;
   }
